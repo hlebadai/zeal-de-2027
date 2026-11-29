@@ -11,3 +11,7 @@
 - [MySQL-DE-RU](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/MySQL-DE-RU.xml)
 
 Иконка PHP основана на логотипе Колина Виброка (Colin Viebrock), [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Использован вариант малых размеров из PHP (Русский) для Dash и Zeal.
+
+- [Web Shop Guides — Интернет-магазин](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Shop-Guides.xml)
+
+Лента Web Shop Guides добавляет шесть новых учебных страниц и SQL-схему отдельным справочником.
