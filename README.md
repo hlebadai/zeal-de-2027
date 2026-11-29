@@ -20,8 +20,10 @@
 
 В Zeal откройте **Docset Library → Installed → Add feed** и по очереди вставьте две ссылки.
 
-- [Bootstrap 5 Shop Guides](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Bootstrap-5-Shop-Guides.xml)
-- [PHP Shop Guides](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/PHP-Shop-Guides.xml)
+- [Bootstrap 5](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Bootstrap-5.xml)
+- [PHP](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/PHP.xml)
+
+[ZIP с обоими справочниками](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/PHP-and-Bootstrap-5.zip) подходит для офлайн-импорта в установленный Zeal.
 
 В обоих справочниках откройте **Guides → Online_Store**. Внизу учебных страниц есть переход ко второму справочнику.
 
