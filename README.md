@@ -15,3 +15,14 @@
 - [Web Shop Guides — Интернет-магазин](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Shop-Guides.xml)
 
 Лента Web Shop Guides добавляет шесть новых учебных страниц и SQL-схему отдельным справочником.
+
+## PHP и Bootstrap 5 с учебными гайдами
+
+В Zeal откройте **Docset Library → Installed → Add feed** и по очереди вставьте две ссылки.
+
+- [Bootstrap 5 Shop Guides](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Bootstrap-5-Shop-Guides.xml)
+- [PHP Shop Guides](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/PHP-Shop-Guides.xml)
+
+В обоих справочниках откройте **Guides → Online_Store**. Внизу учебных страниц есть переход ко второму справочнику.
+
+Сборки включают [документацию Bootstrap 5.3](https://getbootstrap.com/docs/5.3/) и [английское руководство PHP](https://www.php.net/manual/en/), а также отдельные русскоязычные гайды. Документация опубликована на условиях CC BY 3.0, код Bootstrap распространяется по MIT. В сборках есть страница с источниками и лицензиями. Поисковые индексы построены по HTML документации.
