@@ -28,3 +28,8 @@
 В обоих справочниках откройте **Guides → Online_Store**. Внизу учебных страниц есть переход ко второму справочнику.
 
 Сборки включают [документацию Bootstrap 5.3](https://getbootstrap.com/docs/5.3/) и [английское руководство PHP](https://www.php.net/manual/en/), а также отдельные русскоязычные гайды. Документация опубликована на условиях CC BY 3.0, код Bootstrap распространяется по MIT. В сборках есть страница с источниками и лицензиями. Поисковые индексы построены по HTML документации.
+
+## Чудо Обувь на трёх таблицах
+
+В лентах PHP и Bootstrap 5 откройте Footwear_Store. Главы используют users, products и orders.
+[Изменённые файлы Laravel, SQL и страницы гайдов](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Footwear-Three-Tables.zip)
