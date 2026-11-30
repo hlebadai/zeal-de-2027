@@ -31,6 +31,6 @@
 
 ## Чудо Обувь на трёх таблицах
 
-В лентах PHP и Bootstrap 5 откройте Footwear_Store. Главы используют users, products и orders.
+В лентах PHP и Bootstrap 5 откройте Guides → Page layout. Главы используют users, products и orders.
 [Изменённые файлы Laravel, SQL и страницы гайдов](https://raw.githubusercontent.com/hlebadai/zeal-de-2027/main/Footwear-Three-Tables.zip)
 Для пошагового запуска в архиве используйте stages/02 (каталог), stages/03 (корзина) и stages/04 (управление заказами). В Zeal эти главы содержат полные блоки кода для копирования.
